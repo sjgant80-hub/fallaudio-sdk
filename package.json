@@ -1,30 +1,17 @@
 {
   "name": "@ai-native-solutions/fallaudio-sdk",
   "version": "1.0.0",
-  "description": "Sovereign audio SDK: node-safe DSP + WAV codec + browser recorder/player wrappers.",
+  "description": "fallaudio SDK · sovereign single-file library extracted from fallaudio/index.html",
   "type": "module",
   "main": "src/index.js",
-  "exports": {
-    ".": "./src/index.js"
-  },
-  "files": [
-    "src",
-    "README.md",
-    "LICENSE"
-  ],
+  "types": "src/index.d.ts",
+  "files": ["src", "docs", "README.md", "LICENSE"],
   "scripts": {
-    "test": "node test/smoke.mjs"
+    "test": "node --test test/",
+    "smoke": "node examples/smoke.js"
   },
-  "keywords": [
-    "audio",
-    "wav",
-    "dsp",
-    "biquad",
-    "recorder",
-    "editor",
-    "webaudio"
-  ],
-  "author": "ai-nativesolutions.com",
+  "keywords": ["fallaudio", "sdk", "sovereign", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
     "type": "git",
